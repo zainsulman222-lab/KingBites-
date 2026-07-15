@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KingBites - Best Burgers in Town</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+body { line-height: 1.6; color: #333; }
+header { background: #ff5722; color: white; padding: 20px; text-align: center; }
+header h1 { font-size: 2.5rem; }
+nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; }
+.hero { background: url('https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=1200') center/cover; color: white; text-align: center; padding: 100px 20px; }
+.hero h2 { font-size: 3rem; margin-bottom: 10px; text-shadow: 2px 2px 4px #000; }
+.hero button { background: #ff5722; color: white; border: none; padding: 15px 30px; font-size: 1.1rem; border-radius: 5px; cursor: pointer; }
+.menu { padding: 50px 20px; text-align: center; }
+.menu h2 { font-size: 2rem; margin-bottom: 30px; }
+.menu-items { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; }
+.card { background: #f9f9f9; border-radius: 10px; padding: 20px; width: 280px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+.card img { width: 100%; border-radius: 10px; height: 180px; object-fit: cover; }
+.contact { background: #333; color: white; padding: 50px 20px; text-align: center; }
+footer { background: #222; color: white; text-align: center; padding: 20px; }
+@media(max-width: 768px) { .menu-items { flex-direction: column; align-items: center; } header h1 { font-size: 1.8rem; } .hero h2 { font-size: 2rem; } }
+</style>
+</head>
+<body>
+
+<header>
+<h1>KingBites</h1>
+<nav>
+<a href="#home">Home</a>
+<a href="#menu">Menu</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero" id="home">
+<h2>Taste the Royal Bite</h2>
+<p>Best Burgers & Fast Food in Town</p>
+<button>Order Now</button>
+</section>
+
+<section class="menu" id="menu">
+<h2>Our Special Menu</h2>
+<div class="menu-items">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400" alt="Burger">
+<h3>King Burger</h3>
+<p>Juicy beef patty with cheese and special sauce</p>
+<p><b>$5.99</b></p>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=400" alt="Pizza">
+<h3>Cheese Pizza</h3>
+<p>Loaded with mozzarella and fresh toppings</p>
+<p><b>$8.99</b></p>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1546793665-c74683f339c1?w=400" alt="Fries">
+<h3>Crispy Fries</h3>
+<p>Golden fries with ketchup and cheese dip</p>
+<p><b>$2.99</b></p>
+</div>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<h2>Contact Us</h2>
+<p>📍 Lahore, Punjab, Pakistan</p>
+<p>📞 +92 300 1234567</p>
+<p>📧 info@kingbites.com</p>
+</section>
+
+<footer>
+<p>© 2026 KingBites. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
